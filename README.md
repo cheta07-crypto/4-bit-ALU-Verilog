@@ -10,7 +10,7 @@ using Xilinx Vivado. Supports 5 operations selected by a 3-bit opcode.
 | 000 | ADD       | a + b (with carry)   |
 | 001 | SUB       | a - b (2's complement)|
 | 010 | AND       | a & b                |
-| 011 | OR        | a | b                |
+| 011 | OR        | a \| b                |
 | 100 | XOR       | a ^ b                |
 
 ## Module Ports
@@ -27,7 +27,7 @@ using Xilinx Vivado. Supports 5 operations selected by a 3-bit opcode.
 
 Simulated in Xilinx Vivado with two input test sets covering all 5 operations.
 
-ALU Simulation Waveform-(waveform.png)
+![ALU Simulation Waveform](waveform.png)
 
 ## Verification Results
 
